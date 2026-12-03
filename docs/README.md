@@ -36,5 +36,6 @@ Salesforce hosts the documentation and owns its copyright. Storing full text her
 
 ## Related files in this repo
 
+- `handoff/HANDOFF.md`: instructions and scripts for a model to extend this index with a title-based sibling sweep.
 - Code, metadata, and the BSD 3-Clause license: see the repository root and `LICENSE`.
 - `REFERENCE_COPY.md`: describes the upstream source of this copy.
