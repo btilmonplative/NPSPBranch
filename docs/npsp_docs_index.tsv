@@ -1,0 +1,481 @@
+id	relevance	category	title	url
+npsp-001	npsp-core	Allocations and GAUs	Allocations Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_and_manage_donation_allocations.htm&release=264.0.0&type=5
+npsp-002	npsp-core	Allocations and GAUs	Configure Donation Allocations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_donation_allocs.htm&release=264.0.0&type=5
+npsp-003	npsp-core	Allocations and GAUs	Create Allocations for Campaigns	https://help.salesforce.com/s/articleView?id=sfdo.npsp_allocs_for_campaigns.htm&release=264.0.0&type=5
+npsp-004	npsp-core	Campaigns	Configure Campaigns	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_campaigns.htm&release=264.0.0&type=5
+npsp-005	npsp-core	Campaigns	Create and Update Campaign Members Through an Opportunity	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_and_update_campaign_members_through_an_opp.htm&release=264.0.0&type=5
+npsp-006	npsp-core	Campaigns	Create Deduplicated Mailing Lists from a Campaign	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_mailing_lists_from_campaigns.htm&release=264.0.0&type=5
+npsp-007	npsp-core	Configuration and Administration	Advanced NPSP Configurations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_advanced_configuration.htm&release=264.0.0&type=5
+npsp-008	npsp-core	Configuration and Administration	Configure NPSP Features	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_features.htm&release=264.0.0&type=5
+npsp-009	npsp-core	Configuration and Administration	Configure Your NPSP Organization	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_your_org.htm&release=264.0.0&type=5
+npsp-010	npsp-core	Configuration and Administration	Customize Labels	https://help.salesforce.com/s/articleView?id=sfdo.npsp_customizing_labels.htm&release=264.0.0&type=5
+npsp-011	npsp-core	Configuration and Administration	Deploy a Custom Apex Class in the TDTM Framework for NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_deploy_apex_tdtm.htm&release=264.0.0&type=5
+npsp-012	npsp-core	Configuration and Administration	Disable Trigger Handlers for NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_disable_trigger_handlers_2.htm&release=264.0.0&type=5
+npsp-013	npsp-core	Configuration and Administration	Edit or Reschedule NPSP Scheduled Jobs	https://help.salesforce.com/s/articleView?id=sfdo.npsp_edit_or_reschedule_scheduled_jobs.htm&release=264.0.0&type=5
+npsp-014	npsp-core	Configuration and Administration	Feature Configuration Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_feat_config_overview.htm&release=264.0.0&type=5
+npsp-015	npsp-core	Configuration and Administration	General NPSP Administration	https://help.salesforce.com/s/articleView?id=sfdo.npsp_general_admin.htm&release=264.0.0&type=5
+npsp-016	npsp-core	Configuration and Administration	Manage Trigger Handlers for NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_trigger_handlers_2.htm&release=264.0.0&type=5
+npsp-017	npsp-core	Configuration and Administration	Manually Process Batch Jobs	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manually_process_batch_jobs.htm&release=264.0.0&type=5
+npsp-018	npsp-core	Configuration and Administration	Nonprofit Success Pack and Translation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_and_translation.htm&release=264.0.0&type=5
+npsp-019	npsp-core	Configuration and Administration	Optional NPSP Customizations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_optional_customizations.htm&release=264.0.0&type=5
+npsp-020	npsp-core	Configuration and Administration	Post Installation Configuration	https://help.salesforce.com/s/articleView?id=sfdo.npsp_post_install_config_steps.htm&release=264.0.0&type=5
+npsp-021	npsp-core	Configuration and Administration	Recommended Configuration	https://help.salesforce.com/s/articleView?id=sfdo.npsp_recommended_config.htm&release=264.0.0&type=5
+npsp-022	npsp-core	Configuration and Administration	Required Configuration	https://help.salesforce.com/s/articleView?id=sfdo.npsp_required_config.htm&release=264.0.0&type=5
+npsp-023	npsp-core	Configuration and Administration	Set Required Admin Permissions to Manage NPSP Settings	https://help.salesforce.com/s/articleView?id=sfdo.npsp_set_required_perms.htm&release=264.0.0&type=5
+npsp-024	npsp-core	Configuration and Administration	Shield Platform Encryption Compatibility with NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_shield_compatibility.htm&release=264.0.0&type=5
+npsp-025	npsp-core	Configuration and Administration	Table-Driven Trigger Management	https://help.salesforce.com/s/articleView?id=sfdo.tdtm_advanced_configuration_overview.htm&release=264.0.0&type=5
+npsp-026	npsp-core	Contacts and Accounts	Add and Manage Organization Accounts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_and_manage_organization_accounts.htm&release=264.0.0&type=5
+npsp-027	npsp-core	Contacts and Accounts	Add or Remove a Contact	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_or_remove_a_contact.htm&release=264.0.0&type=5
+npsp-028	npsp-core	Contacts and Accounts	Adding Badges to Contact Records	https://help.salesforce.com/s/articleView?id=sfdo.npsp_adding_badges_to_contact_records.htm&release=264.0.0&type=5
+npsp-029	npsp-core	Contacts and Accounts	An Introduction to Categorizing Contacts in Salesforce for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_intro_to_categorizing_contacts_salesforce_for_nonprofits.htm&release=264.0.0&type=5
+npsp-030	npsp-core	Contacts and Accounts	Change My Account Model	https://help.salesforce.com/s/articleView?id=sfdo.npsp_change_my_account_model.htm&release=264.0.0&type=5
+npsp-031	npsp-core	Contacts and Accounts	Configure Accounts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_accounts.htm&release=264.0.0&type=5
+npsp-032	npsp-core	Contacts and Accounts	Configure Contacts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_contacts.htm&release=264.0.0&type=5
+npsp-033	npsp-core	Contacts and Accounts	Configure Duplicate Detection and NPSP Contact Merge	https://help.salesforce.com/s/articleView?id=sfdo.configure_duplicate_detection_and_npsp_contact_merge.htm&release=264.0.0&type=5
+npsp-034	npsp-core	Contacts and Accounts	Configure Leads	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_leads.htm&release=264.0.0&type=5
+npsp-035	npsp-core	Contacts and Accounts	Convert a Lead to a Contact	https://help.salesforce.com/s/articleView?id=sfdo.npsp_convert_a_lead_to_a_contact.htm&release=264.0.0&type=5
+npsp-036	npsp-core	Contacts and Accounts	Deleting Contacts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_deleting_contacts.htm&release=264.0.0&type=5
+npsp-037	npsp-core	Contacts and Accounts	Find and Merge Duplicate Contacts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_merge_contacts.htm&release=264.0.0&type=5
+npsp-038	npsp-core	Contacts and Accounts	Manage NPSP Constituents	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_constituents.htm&release=264.0.0&type=5
+npsp-039	npsp-core	Contacts and Accounts	Manage NPSP Contacts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_contacts.htm&release=264.0.0&type=5
+npsp-040	npsp-core	Contacts and Accounts	Mark a Contact as Do Not Contact or Deceased	https://help.salesforce.com/s/articleView?id=sfdo.npsp_mark_a_contact_as_do_not_contact_or_deceased.htm&release=264.0.0&type=5
+npsp-041	npsp-core	Contacts and Accounts	Phone and Email Workflow Rules	https://help.salesforce.com/s/articleView?id=sfdo.npsp_phone_and_email_workflow_rules.htm&release=264.0.0&type=5
+npsp-042	npsp-core	Contacts and Accounts	What Happens When I Delete an Account?	https://help.salesforce.com/s/articleView?id=sfdo.npsp_what_happens_when_i_delete_an_account.htm&release=264.0.0&type=5
+npsp-043	npsp-core	Contacts and Accounts	Which Account Model Am I Using?	https://help.salesforce.com/s/articleView?id=sfdo.npsp_which_account_model_am_i_using.htm&release=264.0.0&type=5
+npsp-044	npsp-core	Contacts and Accounts	Why and How to Use Leads	https://help.salesforce.com/s/articleView?id=sfdo.npsp_why_and_how_to_use_leads.htm&release=264.0.0&type=5
+npsp-045	npsp-core	Data Import	Additional Automation Using Custom Apex Code	https://help.salesforce.com/s/articleView?id=sfdo.npsp_automation_apex_code.htm&release=264.0.0&type=5
+npsp-046	npsp-core	Data Import	Advanced Mapping Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_adv_mapping_overview.htm&release=264.0.0&type=5
+npsp-047	npsp-core	Data Import	Advanced Mapping Recipes	https://help.salesforce.com/s/articleView?id=sfdo.npsp_di_am_recipes.htm&release=264.0.0&type=5
+npsp-048	npsp-core	Data Import	Advanced Mappings for Elevate	https://help.salesforce.com/s/articleView?id=sfdo.npsp_elevate_adv_mappings.htm&release=264.0.0&type=5
+npsp-049	npsp-core	Data Import	Advanced NPSP Mapping	https://help.salesforce.com/s/articleView?id=sfdo.npsp_advanced_mapping.htm&release=264.0.0&type=5
+npsp-050	npsp-core	Data Import	Are You Ready to Import Data into NPSP?	https://help.salesforce.com/s/articleView?id=sfdo.npsp_are_you_ready.htm&release=264.0.0&type=5
+npsp-051	npsp-core	Data Import	Batch Import Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_batch_import_overview.htm&release=264.0.0&type=5
+npsp-052	npsp-core	Data Import	Configure Batch Data Import	https://help.salesforce.com/s/articleView?id=sfdo.npsp_batch_data_import.htm&release=264.0.0&type=5
+npsp-053	npsp-core	Data Import	Configure NPSP Data Importer	https://help.salesforce.com/s/articleView?id=sfdo.npsp_data_importer.htm&release=264.0.0&type=5
+npsp-054	npsp-core	Data Import	Configure NPSP Data Importer Options	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_di_options.htm&release=264.0.0&type=5
+npsp-055	npsp-core	Data Import	Connect a New Object in Advanced Mapping	https://help.salesforce.com/s/articleView?id=sfdo.npsp_am2_connect_new_object.htm&release=264.0.0&type=5
+npsp-056	npsp-core	Data Import	Create NPSP Data Import Records Connected to a Batch	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_batch_records.htm&release=264.0.0&type=5
+npsp-057	npsp-core	Data Import	Customize Advanced Mapping	https://help.salesforce.com/s/articleView?id=sfdo.npsp_use_advanced_mapping.htm&release=264.0.0&type=5
+npsp-058	npsp-core	Data Import	Delete Imported Records	https://help.salesforce.com/s/articleView?id=sfdo.npsp_delete_imported_records.htm&release=264.0.0&type=5
+npsp-059	npsp-core	Data Import	Do a Trial Run	https://help.salesforce.com/s/articleView?id=sfdo.npsp_do_trial_run.htm&release=264.0.0&type=5
+npsp-060	npsp-core	Data Import	Finalize NPSP Import	https://help.salesforce.com/s/articleView?id=sfdo.npsp_process_finalize_import.htm&release=264.0.0&type=5
+npsp-061	npsp-core	Data Import	How NPSP Data Importer Processes Data	https://help.salesforce.com/s/articleView?id=sfdo.npsp_how_di_works.htm&release=264.0.0&type=5
+npsp-062	npsp-core	Data Import	How the Import Process Works	https://help.salesforce.com/s/articleView?id=sfdo.npsp_how_process_works.htm&release=264.0.0&type=5
+npsp-063	npsp-core	Data Import	Import More Than Two Contacts to a Household at Once	https://help.salesforce.com/s/articleView?id=sfdo.npsp_import_more_than_two_contacts.htm&release=264.0.0&type=5
+npsp-064	npsp-core	Data Import	Map Custom Fields Using Help Text (Legacy)	https://help.salesforce.com/s/articleView?id=sfdo.npsp_map_using_help_text.htm&release=264.0.0&type=5
+npsp-065	npsp-core	Data Import	NPSP Advanced Options	https://help.salesforce.com/s/articleView?id=sfdo.npsp_advanced_options.htm&release=264.0.0&type=5
+npsp-066	npsp-core	Data Import	NPSP Data Importer Templates	https://help.salesforce.com/s/articleView?id=sfdo.npsp_data_importer_templates.htm&release=264.0.0&type=5
+npsp-067	npsp-core	Data Import	NPSP Data Loader Introduction	https://help.salesforce.com/s/articleView?id=sfdo.npsp_intro_data_loader.htm&release=264.0.0&type=5
+npsp-068	npsp-core	Data Import	NPSP Import Data	https://help.salesforce.com/s/articleView?id=sfdo.npsp_import_data.htm&release=264.0.0&type=5
+npsp-069	npsp-core	Data Import	NPSP Import DI Object	https://help.salesforce.com/s/articleView?id=sfdo.npsp_import_di_object.htm&release=264.0.0&type=5
+npsp-070	npsp-core	Data Import	Prepare NPSP Data for Import	https://help.salesforce.com/s/articleView?id=sfdo.npsp_prepare_data_for_import.htm&release=264.0.0&type=5
+npsp-071	npsp-core	Data Import	Process an NPSP Data Import Batch	https://help.salesforce.com/s/articleView?id=sfdo.npsp_process_batch_parent.htm&release=264.0.0&type=5
+npsp-072	npsp-core	Data Import	Process Your Import	https://help.salesforce.com/s/articleView?id=sfdo.npsp_process_import.htm&release=264.0.0&type=5
+npsp-073	npsp-core	Data Import	Schedule a Batch	https://help.salesforce.com/s/articleView?id=sfdo.npsp_schedule_batch.htm&release=264.0.0&type=5
+npsp-074	npsp-core	Data Import	Standard NPSP Data Import Fields	https://help.salesforce.com/s/articleView?id=sfdo.npsp_standard_di_fields.htm&release=264.0.0&type=5
+npsp-075	npsp-core	Data Import	Troubleshoot Invalid NPSP Data Import Help Text Mappings (Legacy)	https://help.salesforce.com/s/articleView?id=sfdo.npsp_troubleshoot_ht_mappings.htm&release=264.0.0&type=5
+npsp-076	npsp-core	Data Import	Troubleshoot NPSP Data Importer Errors	https://help.salesforce.com/s/articleView?id=sfdo.npsp_troubleshoot_di_errors.htm&release=264.0.0&type=5
+npsp-077	npsp-core	Data Import	Understand Field Mappings	https://help.salesforce.com/s/articleView?id=sfdo.npsp_am2_understand_field_mappings.htm&release=264.0.0&type=5
+npsp-078	npsp-core	Data Import	Understand Object Groups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_am2_understand_object_groups.htm&release=264.0.0&type=5
+npsp-079	npsp-core	Data Import	Upload Data from the Template	https://help.salesforce.com/s/articleView?id=sfdo.npsp_upload_data.htm&release=264.0.0&type=5
+npsp-080	npsp-core	Data Import	Using NPSP Data Import Templates	https://help.salesforce.com/s/articleView?id=sfdo.npsp_using_di_template.htm&release=264.0.0&type=5
+npsp-081	npsp-core	Data Import	Verify Data Upload	https://help.salesforce.com/s/articleView?id=sfdo.npsp_verify_upload.htm&release=264.0.0&type=5
+npsp-082	npsp-core	Data Import	Verify Your Upload with Dry Run	https://help.salesforce.com/s/articleView?id=sfdo.npsp_verify_with_dry_run.htm&release=264.0.0&type=5
+npsp-083	npsp-core	Data Model	Nonprofit Success Pack Data Model	https://developer.salesforce.com/docs/platform/data-models/guide/nonprofit-success-pack.html
+npsp-084	npsp-core	Data Model	Salesforce Data Model Notation (developer)	https://developer.salesforce.com/docs/platform/data-models/guide/salesforce-data-model-notation.md
+npsp-085	npsp-core	Donations	Acknowledge Donations by Email	https://help.salesforce.com/s/articleView?id=sfdo.npsp_acknowledge_donations_by_email.htm&release=264.0.0&type=5
+npsp-086	npsp-core	Donations	Build a Flow to Notify Tribute Recipients	https://help.salesforce.com/s/articleView?id=sfdo.npsp_build_flow_notify_tribute.htm&release=264.0.0&type=5
+npsp-087	npsp-core	Donations	Configure Acknowledge Donations by Email	https://help.salesforce.com/s/articleView?id=sfdo.npsp_acknowledge_donations.htm&release=264.0.0&type=5
+npsp-088	npsp-core	Donations	Configure Grants	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_grants.htm&release=264.0.0&type=5
+npsp-089	npsp-core	Donations	Configure In-Kind Gifts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_in_kind_gifts.htm&release=264.0.0&type=5
+npsp-090	npsp-core	Donations	Configure Matching Gifts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_matching_gifts.htm&release=264.0.0&type=5
+npsp-091	npsp-core	Donations	Configure Memberships	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_memberships.htm&release=264.0.0&type=5
+npsp-092	npsp-core	Donations	Configure Tribute Gifts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_tribute_gifts.htm&release=264.0.0&type=5
+npsp-093	npsp-core	Donations	Create and Manage In-Kind Gifts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_and_manage_in-kind_gifts.htm&release=264.0.0&type=5
+npsp-094	npsp-core	Donations	Create and Manage Memberships	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_and_manage_memberships.htm&release=264.0.0&type=5
+npsp-095	npsp-core	Donations	Create Tribute Opportunities (Honor and Memorial Donations)	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_tribute_opportunities_honor_and_memorial_donations.htm&release=264.0.0&type=5
+npsp-096	npsp-core	Donations	Customize Opportunity (Donation) Names	https://help.salesforce.com/s/articleView?id=sfdo.npsp_customize_opportunity_donation_names.htm&release=264.0.0&type=5
+npsp-097	npsp-core	Donations	Disable NPSP Contact Role Automation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_disable_ocr_automation.htm&release=264.0.0&type=5
+npsp-098	npsp-core	Donations	Donations Glossary	https://help.salesforce.com/s/articleView?id=sfdo.npsp_donations_glossary.htm&release=264.0.0&type=5
+npsp-099	npsp-core	Donations	Manage Donations and Other Gift Types	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_opp_donations.htm&release=264.0.0&type=5
+npsp-100	npsp-core	Donations	Manage Donations in Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_donations_in_salesforce.htm&release=264.0.0&type=5
+npsp-101	npsp-core	Donations	Manage Grantseeking Opportunities	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_manage_grants.htm&release=264.0.0&type=5
+npsp-102	npsp-core	Donations	Manage Pledges	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_pledges.htm&release=264.0.0&type=5
+npsp-103	npsp-core	Donations	NPSP Logic for Creating Opportunity Contact Roles	https://help.salesforce.com/s/articleView?id=sfdo.npsp_logic_for_creating_ocrs.htm&release=264.0.0&type=5
+npsp-104	npsp-core	Donations	Work with Matching Gifts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_work_with_matching_gifts.htm&release=264.0.0&type=5
+npsp-105	npsp-core	Donations	Working with Opportunity Sales Processes	https://help.salesforce.com/s/articleView?id=sfdo.npsp_working_with_opportunity_sales_processes.htm&release=264.0.0&type=5
+npsp-106	npsp-core	Engagement Plans and Levels	Configure Engagement Plans	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_engage_plans.htm&release=264.0.0&type=5
+npsp-107	npsp-core	Engagement Plans and Levels	Configure Levels	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_levels.htm&release=264.0.0&type=5
+npsp-108	npsp-core	Engagement Plans and Levels	Create and Manage Engagement Plans	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_and_manage_engagement_plans.htm&release=264.0.0&type=5
+npsp-109	npsp-core	Engagement Plans and Levels	Create and Manage Levels	https://help.salesforce.com/s/articleView?id=sfdo.create_and_manage_levels.htm&release=264.0.0&type=5
+npsp-110	npsp-core	General	Add Experience Cloud Components to Your Donor Portal	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_experience_cloud_components_to_your_site.htm&release=264.0.0&type=5
+npsp-111	npsp-core	General	Apex Class Descriptions for NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_apex_class_descriptions.htm&release=264.0.0&type=5
+npsp-112	npsp-core	General	Clean and Format Your Data	https://help.salesforce.com/s/articleView?id=sfdo.npsp_clean_format_data.htm&release=264.0.0&type=5
+npsp-113	npsp-core	General	Delete Deprecated Items from Your NPSP Org	https://help.salesforce.com/s/articleView?id=sfdo.npsp_delete_deprecated_items_from_your_org.htm&release=264.0.0&type=5
+npsp-114	npsp-core	General	Get Started with Salesforce for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_get_started_with_nonprofit_cloud.htm&release=264.0.0&type=5
+npsp-115	npsp-core	General	Handling Anonymous Donors With Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.npsp_handling_anonymous_donors.htm&release=264.0.0&type=5
+npsp-116	npsp-core	General	Keep Up With NPSP and Salesforce Releases	https://help.salesforce.com/s/articleView?id=sfdo.npsp_keep_up_with_npsp_and_salesforce_releases.htm&release=264.0.0&type=5
+npsp-117	npsp-core	General	Manage Special Gift Types	https://help.salesforce.com/s/articleView?id=sfdo.npsp_special_gift_types.htm&release=264.0.0&type=5
+npsp-118	npsp-core	General	Nonprofit Success Pack (NPSP) Managed Package	https://help.salesforce.com/s/articleView?id=sfdo.nonprofit_success_pack.htm&release=264.0.0&type=5
+npsp-119	npsp-core	General	NPSP Constituent Engagement	https://help.salesforce.com/s/articleView?id=sfdo.npsp_constituent_engagement.htm&release=264.0.0&type=5
+npsp-120	npsp-core	General	Salesforce Fundamentals for NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_salesforce_fundamentals.htm&release=264.0.0&type=5
+npsp-121	npsp-core	Gift Entry	Configure Batch Numbers for Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_batch_numbers.htm&release=264.0.0&type=5
+npsp-122	npsp-core	Gift Entry	Configure Gift Entry	https://help.salesforce.com/s/articleView?id=sfdo.npsp_gift_entry.htm&release=264.0.0&type=5
+npsp-123	npsp-core	Gift Entry	Create a Batch	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_batch.htm&release=264.0.0&type=5
+npsp-124	npsp-core	Gift Entry	Create and Edit Gift Entry Batches	https://help.salesforce.com/s/articleView?id=sfdo.npsp_ge_create_edit_batches.htm&release=264.0.0&type=5
+npsp-125	npsp-core	Gift Entry	Create or Edit a Gift Entry Template	https://help.salesforce.com/s/articleView?id=sfdo.npsp_ge_create_template.htm&release=264.0.0&type=5
+npsp-126	npsp-core	Gift Entry	Default Gift Entry Template	https://help.salesforce.com/s/articleView?id=sfdo.npsp_default_ge_template.htm&release=264.0.0&type=5
+npsp-127	npsp-core	Gift Entry	Enter Gifts in Gift Entry	https://help.salesforce.com/s/articleView?id=sfdo.npsp_enter_gifts_in_ge.htm&release=264.0.0&type=5
+npsp-128	npsp-core	Gift Entry	NPSP Data Management Best Practices	https://help.salesforce.com/s/articleView?id=sfdo.npsp_data_mgmt_bp.htm&release=264.0.0&type=5
+npsp-129	npsp-core	Gift Entry	NPSP Gift Entry Templates	https://help.salesforce.com/s/articleView?id=sfdo.npsp_gift_entry_templates.htm&release=264.0.0&type=5
+npsp-130	npsp-core	Gift Entry	Process a Collection of Gifts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_process_collection_gifts.htm&release=264.0.0&type=5
+npsp-131	npsp-core	Households and Addresses	Add a Household Account	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_a_household_account.htm&release=264.0.0&type=5
+npsp-132	npsp-core	Households and Addresses	Add or Update an Address	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_or_update_addr.htm&release=264.0.0&type=5
+npsp-133	npsp-core	Households and Addresses	Address Management Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_address_management_overview.htm&release=264.0.0&type=5
+npsp-134	npsp-core	Households and Addresses	Address Potential Duplicate Contacts from the Contact Page	https://help.salesforce.com/s/articleView?id=sfdo.npsp_address_potential_duplicate_contacts_from_the_contact_page.htm&release=264.0.0&type=5
+npsp-135	npsp-core	Households and Addresses	Change the Primary Contact for a Household	https://help.salesforce.com/s/articleView?id=sfdo.npsp_change_the_primary_contact_for_a_household.htm&release=264.0.0&type=5
+npsp-136	npsp-core	Households and Addresses	Configure Address Management	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_addresses.htm&release=264.0.0&type=5
+npsp-137	npsp-core	Households and Addresses	Convert to the Nonprofit Success Pack Household Account Model	https://help.salesforce.com/s/articleView?id=sfdo.npsp_convert_to_household_acct_model.htm&release=264.0.0&type=5
+npsp-138	npsp-core	Households and Addresses	Customize Household Names	https://help.salesforce.com/s/articleView?id=sfdo.npsp_customize_household_names.htm&release=264.0.0&type=5
+npsp-139	npsp-core	Households and Addresses	Manage NPSP Addresses	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_addresses.htm&release=264.0.0&type=5
+npsp-140	npsp-core	Households and Addresses	Manage NPSP Household and Organization Accounts	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_household_and_org_accts.htm&release=264.0.0&type=5
+npsp-141	npsp-core	Households and Addresses	Mark an Address as Undeliverable	https://help.salesforce.com/s/articleView?id=sfdo.npsp_mark_undeliverable.htm&release=264.0.0&type=5
+npsp-142	npsp-core	Households and Addresses	Merge or Split Households	https://help.salesforce.com/s/articleView?id=sfdo.npsp_merge_or_split_households.htm&release=264.0.0&type=5
+npsp-143	npsp-core	Households and Addresses	Override the Default Household Address for a Contact	https://help.salesforce.com/s/articleView?id=sfdo.npsp_override_the_default_address_for_a_contact.htm&release=264.0.0&type=5
+npsp-144	npsp-core	Households and Addresses	Specify a Default Mailing Address for a Household or Organization	https://help.salesforce.com/s/articleView?id=sfdo.npsp_specify_default_mail_addr_for_household_or_org.htm&release=264.0.0&type=5
+npsp-145	npsp-core	Households and Addresses	Specify a Preferred Phone Number and Email Address for a Contact	https://help.salesforce.com/s/articleView?id=sfdo.npsp_specify_preferred_phone_and_email_for_contact.htm&release=264.0.0&type=5
+npsp-146	npsp-core	Households and Addresses	Specify a Seasonal Address	https://help.salesforce.com/s/articleView?id=sfdo.npsp_specify_seasonal_addr.htm&release=264.0.0&type=5
+npsp-147	npsp-core	Households and Addresses	What is the Household Account Model?	https://help.salesforce.com/s/articleView?id=sfdo.npsp_what_is_an_account_model.htm&release=264.0.0&type=5
+npsp-148	npsp-core	Install and Upgrade	Enhanced Recurring Donations Upgrade Guide	https://help.salesforce.com/s/articleView?id=sfdo.npsp_enhanced_rd_upgrade_guide.htm&release=264.0.0&type=5
+npsp-149	npsp-core	Install and Upgrade	Find Your NPSP Installation Date and Version	https://help.salesforce.com/s/articleView?id=sfdo.npsp_find_your_installation_date.htm&release=264.0.0&type=5
+npsp-150	npsp-core	Install and Upgrade	Get Ready to Configure NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_get_ready_config.htm&release=264.0.0&type=5
+npsp-151	npsp-core	Install and Upgrade	Install NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_install.htm&release=264.0.0&type=5
+npsp-152	npsp-core	Install and Upgrade	Install or Upgrade NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_install_or_upgrade.htm&release=264.0.0&type=5
+npsp-153	npsp-core	Install and Upgrade	Uninstall NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_uninstall.htm&release=264.0.0&type=5
+npsp-154	npsp-core	Install and Upgrade	Upgrade to Nonprofit Success Pack from a Previous Version of NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_upgrade_from_a_previous_version.htm&release=264.0.0&type=5
+npsp-155	npsp-core	Install and Upgrade	Which Version of NPSP Am I Using?	https://help.salesforce.com/s/articleView?id=sfdo.npsp_which_version_am_i_using.htm&release=264.0.0&type=5
+npsp-156	npsp-core	Install and Upgrade	Which Version of Recurring Donations Am I Using?	https://help.salesforce.com/s/articleView?id=sfdo.npsp_which_version_of_rds_am_i_using.htm&release=264.0.0&type=5
+npsp-157	npsp-core	Legacy	General Legacy NPSP Information	https://help.salesforce.com/s/articleView?id=sfdo.npsp_general_legacy_information.htm&release=264.0.0&type=5
+npsp-158	npsp-core	Legacy	Legacy Account Models	https://help.salesforce.com/s/articleView?id=sfdo.npsp_legacy_account_models.htm&release=264.0.0&type=5
+npsp-159	npsp-core	Legacy	Legacy NP Starter Pack	https://help.salesforce.com/s/articleView?id=sfdo.np_starter_pack.htm&release=264.0.0&type=5
+npsp-160	npsp-core	Legacy	Legacy NPSP Documentation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_legacy_docs.htm&release=264.0.0&type=5
+npsp-161	npsp-core	Legacy	Nonprofit Starter Pack (NPSP) - Legacy Documentation	https://help.salesforce.com/s/articleView?id=sfdo.np_starter_pack_legacy_docs.htm&release=264.0.0&type=5
+npsp-162	npsp-core	Legacy	Nonprofit Starter Pack (NPSP) Documentation - Salesforce Classic Archive	https://help.salesforce.com/s/articleView?id=sfdo.np_starter_pack_docs_salesforce_classic.htm&release=264.0.0&type=5
+npsp-163	npsp-core	Payments and Refunds	Add a Single-Payment Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_a_single-payment_donation.htm&release=264.0.0&type=5
+npsp-164	npsp-core	Payments and Refunds	Configure Opportunity Payments in NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_opportunity_payments.htm&release=264.0.0&type=5
+npsp-165	npsp-core	Payments and Refunds	Manage Donation Payments	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_donations_payments.htm&release=264.0.0&type=5
+npsp-166	npsp-core	Payments and Refunds	Refund Donation Payments	https://help.salesforce.com/s/articleView?id=sfdo.npsp_refund_donation_payments.htm&release=264.0.0&type=5
+npsp-167	npsp-core	Recurring Donations	Add Custom Fields to the Recurring Donation Entry Form	https://help.salesforce.com/s/articleView?id=sfdo.npsp_add_custom_fields_to_rd_entry.htm&release=264.0.0&type=5
+npsp-168	npsp-core	Recurring Donations	Automate Recurring Donation Status Changes	https://help.salesforce.com/s/articleView?id=sfdo.npsp_automate_rd_status.htm&release=264.0.0&type=5
+npsp-169	npsp-core	Recurring Donations	Automatic Recurring Donations Naming	https://help.salesforce.com/s/articleView?id=sfdo.npsp_automatic_rd_naming.htm&release=264.0.0&type=5
+npsp-170	npsp-core	Recurring Donations	Change the Number of Installments Displayed in the Upcoming Installments Component	https://help.salesforce.com/s/articleView?id=sfdo.npsp_change_number_of_installments.htm&release=264.0.0&type=5
+npsp-171	npsp-core	Recurring Donations	Change, Close, or Delete a Legacy Recurring Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_change_close_del_legacy_rd.htm&release=264.0.0&type=5
+npsp-172	npsp-core	Recurring Donations	Change, Close, or Delete a Recurring Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_change_close_or_delete_recur.htm&release=264.0.0&type=5
+npsp-173	npsp-core	Recurring Donations	Configure Legacy Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_legacy_recurr_dons.htm&release=264.0.0&type=5
+npsp-174	npsp-core	Recurring Donations	Configure Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_recurring_donations.htm&release=264.0.0&type=5
+npsp-175	npsp-core	Recurring Donations	Create a Recurring Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_a_recurring_donation.htm&release=264.0.0&type=5
+npsp-176	npsp-core	Recurring Donations	Create Allocations for Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_allocations_for_recurring_donations.htm&release=264.0.0&type=5
+npsp-177	npsp-core	Recurring Donations	Create Custom Installment Periods for Legacy Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_cust_install_periods_recurring_donations.htm&release=264.0.0&type=5
+npsp-178	npsp-core	Recurring Donations	Create Legacy Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_legacy_recur_donation.htm&release=264.0.0&type=5
+npsp-179	npsp-core	Recurring Donations	Enter Additional Donations for an Existing Recurring Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_enter_donations_for_an_existing_rd.htm&release=264.0.0&type=5
+npsp-180	npsp-core	Recurring Donations	Import Recurring Donations and Installment Opportunities	https://help.salesforce.com/s/articleView?id=sfdo.npsp_import_rd2_and_opps.htm&release=264.0.0&type=5
+npsp-181	npsp-core	Recurring Donations	Improve Recurring Donations Batch Processing Speed	https://help.salesforce.com/s/articleView?id=sfdo.improve_recurring_donations_batch_processing_speed.htm&release=264.0.0&type=5
+npsp-182	npsp-core	Recurring Donations	Legacy NPSP Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_legacy_recurring_donations.htm&release=264.0.0&type=5
+npsp-183	npsp-core	Recurring Donations	Legacy Recurring Donations versus Opportunity Payments	https://help.salesforce.com/s/articleView?id=sfdo.npsp_recurring_donations_vs_opp_donation_payments.htm&release=264.0.0&type=5
+npsp-184	npsp-core	Recurring Donations	Manage Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_recurring_donations.htm&release=264.0.0&type=5
+npsp-185	npsp-core	Recurring Donations	Map Custom Recurring Donation Status Values to a State	https://help.salesforce.com/s/articleView?id=sfdo.npsp_map_status_to_state.htm&release=264.0.0&type=5
+npsp-186	npsp-core	Recurring Donations	Map Recurring Donation Fields to Custom Opportunity Fields	https://help.salesforce.com/s/articleView?id=sfdo.npsp_map_recurring_donation_fields_to_opp_fields.htm&release=264.0.0&type=5
+npsp-187	npsp-core	Recurring Donations	NPSP Recurring Donation Administration	https://help.salesforce.com/s/articleView?id=sfdo.npsp_recurring_donations_admin.htm&release=264.0.0&type=5
+npsp-188	npsp-core	Recurring Donations	Pause a Recurring Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_pause_a_recurring_donation.htm&release=264.0.0&type=5
+npsp-189	npsp-core	Recurring Donations	Process Installment Opportunities	https://help.salesforce.com/s/articleView?id=sfdo.npsp_process_installment_opps.htm&release=264.0.0&type=5
+npsp-190	npsp-core	Recurring Donations	Recurring Donations Installments API	https://help.salesforce.com/s/articleView?id=sfdo.npsp_rd_installments_api.htm&release=264.0.0&type=5
+npsp-191	npsp-core	Recurring Donations	Recurring Donations Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_recurring_donations_overview.htm&release=264.0.0&type=5
+npsp-192	npsp-core	Recurring Donations	Recurring Donations Pause API	https://help.salesforce.com/s/articleView?id=sfdo.npsp_rd_pause_api.htm&release=264.0.0&type=5
+npsp-193	npsp-core	Recurring Donations	Recurring Donations Schedules API	https://help.salesforce.com/s/articleView?id=sfdo.npsp_rd_schedules_api.htm&release=264.0.0&type=5
+npsp-194	npsp-core	Recurring Donations	Standard Field Mapping for Legacy Recurring Donations	https://help.salesforce.com/s/articleView?id=sfdo.npsp_recurring_donations_standard_field_mapping.htm&release=264.0.0&type=5
+npsp-195	npsp-core	Recurring Donations	Track Upgrades, Downgrades, and Other Recurring Giving Changes	https://help.salesforce.com/s/articleView?id=sfdo.npsp_track_rd_changes.htm&release=264.0.0&type=5
+npsp-196	npsp-core	Recurring Donations	Update the Schedule of an Annual Recurring Donation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_update_annual_rd.htm&release=264.0.0&type=5
+npsp-197	npsp-core	Relationships and Affiliations	Create an Affiliation with an Organization	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_an_affiliation_with_an_organization.htm&release=264.0.0&type=5
+npsp-198	npsp-core	Relationships and Affiliations	Create, Edit, and View Contact Relationships	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_edit_and_view_relationships.htm&release=264.0.0&type=5
+npsp-199	npsp-core	Relationships and Affiliations	Manage Relationships Settings	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_relationships_settings.htm&release=264.0.0&type=5
+npsp-200	npsp-core	Relationships and Affiliations	NPSP Objects and Relationships	https://help.salesforce.com/s/articleView?id=sfdo.npsp_data_dictionary.htm&release=264.0.0&type=5
+npsp-201	npsp-core	Relationships and Affiliations	Primary Contact vs. Primary Affiliation	https://help.salesforce.com/s/articleView?id=sfdo.npsp_primary_contact_vs_primary_affiliation.htm&release=264.0.0&type=5
+npsp-202	npsp-core	Release Notes	Nonprofit Success Pack (Managed Package) Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.npsp_mp_release_notes.htm&release=264.0.0&type=5
+npsp-203	npsp-core	Release Notes	Nonprofit Success Pack Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.nonprofit_success_pack_release_notes_242.htm&release=264.0.0&type=5
+npsp-204	npsp-core	Release Notes	Nonprofit Success Pack Summer '22 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_npsp_nonprofit_success_pack_release_notes_238.htm&release=264.0.0&type=5
+npsp-205	npsp-core	Release Notes	Nonprofit Success Pack Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.nonprofit_success_pack_release_notes_240.htm&release=264.0.0&type=5
+npsp-206	npsp-core	Reports and Dashboards	Configure the Reports & Dashboards Package	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_reports_pkg.htm&release=264.0.0&type=5
+npsp-207	npsp-core	Reports and Dashboards	Deluxe Custom Reports	https://help.salesforce.com/s/articleView?id=sfdo.npsp_deluxe_custom_reports.htm&release=264.0.0&type=5
+npsp-208	npsp-core	Reports and Dashboards	How to Manage Reports: A Guide for Admins	https://help.salesforce.com/s/articleView?id=sfdo.npsp_how_to_manage_reports.htm&release=264.0.0&type=5
+npsp-209	npsp-core	Reports and Dashboards	NPSP Reporting and Analytics	https://help.salesforce.com/s/articleView?id=sfdo.npsp_reporting_and_analytics.htm&release=264.0.0&type=5
+npsp-210	npsp-core	Reports and Dashboards	NPSP Reports Workbook	https://help.salesforce.com/s/articleView?id=sfdo.npsp_reports_workbook.htm&release=264.0.0&type=5
+npsp-211	npsp-core	Reports and Dashboards	Tableau with NPSP	https://help.salesforce.com/s/articleView?id=sfdo.npsp_tableau.htm&release=264.0.0&type=5
+npsp-212	npsp-core	Rollups	Batch Job Modes for Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_custom_rllps_jobs.htm&release=264.0.0&type=5
+npsp-213	npsp-core	Rollups	Configure Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_custom_rllps.htm&release=264.0.0&type=5
+npsp-214	npsp-core	Rollups	Configure Soft Credit Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_soft_credit_match_gift_rollup_settings.htm&release=264.0.0&type=5
+npsp-215	npsp-core	Rollups	Convert Opportunity Rollups into Payment Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_convert_opp_rollups.htm&release=264.0.0&type=5
+npsp-216	npsp-core	Rollups	Create Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_a_customizable_rollup.htm&release=264.0.0&type=5
+npsp-217	npsp-core	Rollups	Create Filter Groups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_a_filter_group.htm&release=264.0.0&type=5
+npsp-218	npsp-core	Rollups	Customizable Rollups and Soft Credits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_custom_rllps_softcredits.htm&release=264.0.0&type=5
+npsp-219	npsp-core	Rollups	Customizable Rollups Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_customizable_rollups_overview.htm&release=264.0.0&type=5
+npsp-220	npsp-core	Rollups	Customizable Rollups Recipes	https://help.salesforce.com/s/articleView?id=sfdo.npsp_custom_rllps_recipes.htm&release=264.0.0&type=5
+npsp-221	npsp-core	Rollups	Enable Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_enable_customizable_rollups.htm&release=264.0.0&type=5
+npsp-222	npsp-core	Rollups	Hard Credit vs. Soft Credit Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_hard_vs_soft_cred_rllps.htm&release=264.0.0&type=5
+npsp-223	npsp-core	Rollups	Manage Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_rollups.htm&release=264.0.0&type=5
+npsp-224	npsp-core	Rollups	Manually Recalculate Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manually_recalculate_rollups.htm&release=264.0.0&type=5
+npsp-225	npsp-core	Rollups	NPSP Donation Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_donations_rollups.htm&release=264.0.0&type=5
+npsp-226	npsp-core	Rollups	NPSP Out-of-Box Donation Rollups (Legacy)	https://help.salesforce.com/s/articleView?id=sfdo.npsp_opp_donation_rollups_overview.htm&release=264.0.0&type=5
+npsp-227	npsp-core	Rollups	Rollups Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_rollups_overview.htm&release=264.0.0&type=5
+npsp-228	npsp-core	Rollups	Test Customizable Rollups in your Sandbox	https://help.salesforce.com/s/articleView?id=sfdo.npsp_test_custom_rollups.htm&release=264.0.0&type=5
+npsp-229	npsp-core	Rollups	Things to Know Before Enabling Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.npsp_before_enable_custom_rollups.htm&release=264.0.0&type=5
+npsp-230	npsp-core	Rollups	User Defined Rollups (Legacy)	https://help.salesforce.com/s/articleView?id=sfdo.npsp_user_defined_rollups.htm&release=264.0.0&type=5
+npsp-231	npsp-core	Soft Credits	Automated Soft Credits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_automated_soft_credits.htm&release=264.0.0&type=5
+npsp-232	npsp-core	Soft Credits	Configure Automated and Manual Soft Credits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_config_soft_credits.htm&release=264.0.0&type=5
+npsp-233	npsp-core	Soft Credits	Manage Soft Credits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_soft_credits_match_gifts.htm&release=264.0.0&type=5
+npsp-234	npsp-core	Soft Credits	Manually Create Soft Credits	https://help.salesforce.com/s/articleView?id=sfdo.npsp_create_soft_credits.htm&release=264.0.0&type=5
+npsp-235	npsp-core	Soft Credits	Soft Credits Overview	https://help.salesforce.com/s/articleView?id=sfdo.npsp_soft_credits_overview.htm&release=264.0.0&type=5
+npsp-236	npsp-core	Troubleshooting and FAQ	Common Health Check Errors	https://help.salesforce.com/s/articleView?id=sfdo.npsp_common_health_check_errors.htm&release=264.0.0&type=5
+npsp-237	npsp-core	Troubleshooting and FAQ	Configure Error Handling	https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_error_handling.htm&release=264.0.0&type=5
+npsp-238	npsp-core	Troubleshooting and FAQ	NPSP FAQ	https://help.salesforce.com/s/articleView?id=sfdo.npsp_faq.htm&release=264.0.0&type=5
+npsp-239	npsp-core	Troubleshooting and FAQ	NPSP Troubleshooting	https://help.salesforce.com/s/articleView?id=sfdo.npsp_troubleshooting.htm&release=264.0.0&type=5
+npsp-240	npsp-core	Troubleshooting and FAQ	Run a Health Check in Your Org	https://help.salesforce.com/s/articleView?id=sfdo.npsp_run_health_check.htm&release=264.0.0&type=5
+npsp-241	npsp-core	Troubleshooting and FAQ	Troubleshoot the Nonprofit Success Pack	https://help.salesforce.com/s/articleView?id=sfdo.npsp_troubleshoot.htm&release=264.0.0&type=5
+npsp-242	npsp-core	Troubleshooting and FAQ	View NPSP Errors	https://help.salesforce.com/s/articleView?id=sfdo.npsp_view_errors.htm&release=264.0.0&type=5
+npsp-243	npsp-mention	Case Management	Add New Clients	https://help.salesforce.com/s/articleView?id=sfdo.cm_create_client_record.htm&release=264.0.0&type=5
+npsp-244	npsp-mention	Case Management	Create Household Account Record Type	https://help.salesforce.com/s/articleView?id=sfdo.cm_create_household_account_record_type.htm&release=264.0.0&type=5
+npsp-245	npsp-mention	Data Integrity	About Managing Duplicate Contacts	https://help.salesforce.com/s/articleView?id=sfdo.ip_about_managing_duplicate_contacts.htm&release=264.0.0&type=5
+npsp-246	npsp-mention	Data Integrity	Data Integrity Architecture	https://help.salesforce.com/s/articleView?id=sfdo.ip_architecture_data_integrity.htm&release=264.0.0&type=5
+npsp-247	npsp-mention	Data Integrity	Manage Data Integrity Duplicates	https://help.salesforce.com/s/articleView?id=sfdo.ip_manage_data_integrity_duplicates.htm&release=264.0.0&type=5
+npsp-248	npsp-mention	Data Integrity	Overview	https://help.salesforce.com/s/articleView?id=sfdo.ip_overview.htm&release=264.0.0&type=5
+npsp-249	npsp-mention	Education Data Architecture (compatibility)	Prerequisites and Compatibility	https://help.salesforce.com/s/articleView?id=sfdo.eda_prereqs_compatibility.htm&release=264.0.0&type=5
+npsp-250	npsp-mention	Einstein for Nonprofits	Before You Install Einstein for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.efn_before_you_install.htm&release=264.0.0&type=5
+npsp-251	npsp-mention	Einstein for Nonprofits	Einstein for Nonprofits Architecture	https://help.salesforce.com/s/articleView?id=sfdo.efn_architecture_overview.htm&release=264.0.0&type=5
+npsp-252	npsp-mention	General	Manage NPSP Programs	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_programs.htm&release=264.0.0&type=5
+npsp-253	npsp-mention	Gift Entry Manager	Configure Your Accounts	https://help.salesforce.com/s/articleView?id=sfdo.gem_configure_your_accounts.htm&release=264.0.0&type=5
+npsp-254	npsp-mention	Marketing Cloud for Nonprofits	Marketing Cloud Engagement for Nonprofits - NPSP	https://help.salesforce.com/s/articleView?id=sfdo.mcngo_sync_data.htm&release=264.0.0&type=5
+npsp-255	npsp-mention	Migration to Nonprofit Cloud	Complete Nonprofit Cloud Prerequisites	https://help.salesforce.com/s/articleView?id=sfdo.npc_prerequisites.htm&release=264.0.0&type=5
+npsp-256	npsp-mention	Migration to Nonprofit Cloud	Nonprofit Cloud Migration and Implementation Guides	https://help.salesforce.com/s/articleView?id=sfdo.npc_implementation_migration_guides.htm&release=264.0.0&type=5
+npsp-257	npsp-mention	Migration to Nonprofit Cloud	Nonprofit Cloud Setup	https://help.salesforce.com/s/articleView?id=sfdo.npc_set_up_nonprofit_cloud_parent.htm&release=264.0.0&type=5
+npsp-258	npsp-mention	Release Notes	How to Use the Salesforce for Education and Nonprofit Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_edu_ngo_how_to_242.htm&release=264.0.0&type=5
+npsp-259	npsp-mention	Release Notes	Release Note Changes	https://help.salesforce.com/s/articleView?id=sfdo.release_notes_change_log_246.htm&release=264.0.0&type=5
+npsp-260	npsp-mention	Release Notes	Release Note Changes	https://help.salesforce.com/s/articleView?id=sfdo.release_notes_change_log_244.htm&release=264.0.0&type=5
+npsp-261	npsp-mention	Release Notes	Salesforce for Nonprofits Spring '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_nonprofit_cloud_242.htm&release=264.0.0&type=5
+npsp-262	npsp-mention	Release Notes	Salesforce for Nonprofits Summer '22 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_nonprofit_cloud_238.htm&release=264.0.0&type=5
+npsp-263	npsp-mention	Release Notes	Salesforce for Nonprofits Summer '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_sf_for_nonprofits_244.htm&release=264.0.0&type=5
+npsp-264	npsp-mention	Release Notes	Salesforce for Nonprofits Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_nonprofit_cloud_240.htm&release=264.0.0&type=5
+npsp-265	npsp-mention	Release Notes	Salesforce for Nonprofits Winter '24 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_sf_for_nonprofits.htm&release=264.0.0&type=5
+npsp-266	npsp-mention	Release Notes	Salesforce.org Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.release_notes_sfdo.htm&release=264.0.0&type=5
+npsp-267	npsp-mention	Release Notes	Salesforce.org Summer '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.release_notes_sfdo_244.htm&release=264.0.0&type=5
+npsp-268	npsp-mention	Release Notes	Salesforce.org Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.release_notes_sfdo_240.htm&release=264.0.0&type=5
+npsp-269	npsp-mention	Release Notes	Salesforce.org Winter '24 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.release_notes_sfdo_246.htm&release=264.0.0&type=5
+npsp-270	npsp-mention	Volunteers for Salesforce	Customize the Volunteer Signup Page	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_customize_volunteer_signup.htm&release=264.0.0&type=5
+npsp-271	adjacent	Accounting Subledger	Accounting Subledger Jobs	https://help.salesforce.com/s/articleView?id=sfdo.asl_jobs.htm&release=264.0.0&type=5
+npsp-272	adjacent	Accounting Subledger	Accounting Subledger Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.accounting_subledger_release_notes_242.htm&release=264.0.0&type=5
+npsp-273	adjacent	Accounting Subledger	Accounting Subledger Terminology	https://help.salesforce.com/s/articleView?id=sfdo.asl_terminology.htm&release=264.0.0&type=5
+npsp-274	adjacent	Accounting Subledger	Assign Accounting Subledger Permission Sets	https://help.salesforce.com/s/articleView?id=sfdo.asl_permissions.htm&release=264.0.0&type=5
+npsp-275	adjacent	Accounting Subledger	Assign General Ledger Codes	https://help.salesforce.com/s/articleView?id=sfdo.asl_rn_assign_gl_codes_242.htm&release=264.0.0&type=5
+npsp-276	adjacent	Accounting Subledger	Configure Accounting Set Settings	https://help.salesforce.com/s/articleView?id=sfdo.asl_configure_accounting_set_settings.htm&release=264.0.0&type=5
+npsp-277	adjacent	Accounting Subledger	Configure an Accounting Set for Fundraising	https://help.salesforce.com/s/articleView?id=sfdo.asl_configure_an_accounting_set_for_fundraising.htm&release=264.0.0&type=5
+npsp-278	adjacent	Accounting Subledger	Filter Records for Accounting Subledger Jobs	https://help.salesforce.com/s/articleView?id=sfdo.asl_rn_job_filter.htm&release=264.0.0&type=5
+npsp-279	adjacent	Accounting Subledger	Run Accounting Subledger Jobs	https://help.salesforce.com/s/articleView?id=sfdo.asl_rn_run_asl_jobs_242.htm&release=264.0.0&type=5
+npsp-280	adjacent	Accounting Subledger	Run Accounting Subledger Jobs Manually	https://help.salesforce.com/s/articleView?id=sfdo.asl_run_jobs_manually.htm&release=264.0.0&type=5
+npsp-281	adjacent	Accounting Subledger	Set Up Data Pipelines for Accounting Subledger	https://help.salesforce.com/s/articleView?id=sfdo.asl_set_up_data_pipelines.htm&release=264.0.0&type=5
+npsp-282	adjacent	Accounting Subledger	View Transaction Journal Records	https://help.salesforce.com/s/articleView?id=sfdo.asl_rn_view_tj_records_242.htm&release=264.0.0&type=5
+npsp-283	adjacent	Case Management	Configure Intakes	https://help.salesforce.com/s/articleView?id=sfdo.cm_config_intakes.htm&release=264.0.0&type=5
+npsp-284	adjacent	Case Management	Configure Service Schedules	https://help.salesforce.com/s/articleView?id=sfdo.cm_service_schedules.htm&release=264.0.0&type=5
+npsp-285	adjacent	Case Management	Create Sharing Rules	https://help.salesforce.com/s/articleView?id=sfdo.cm_create_sharing_rules.htm&release=264.0.0&type=5
+npsp-286	adjacent	Case Management	Data Deletion for CM	https://help.salesforce.com/s/articleView?id=sfdo.cm_data_deletion.htm&release=264.0.0&type=5
+npsp-287	adjacent	Case Management	Nonprofit Case Management (Managed Package) Documentation	https://help.salesforce.com/s/articleView?id=sfdo.case_management.htm&release=264.0.0&type=5
+npsp-288	adjacent	Case Management	Post-Installation Required Tasks	https://help.salesforce.com/s/articleView?id=sfdo.cm_post_install_req_tasks.htm&release=264.0.0&type=5
+npsp-289	adjacent	Case Management	Reporting and Analytics	https://help.salesforce.com/s/articleView?id=sfdo.cm_reporting_and_analytics.htm&release=264.0.0&type=5
+npsp-290	adjacent	Data Integrity	About Contact Standardization	https://help.salesforce.com/s/articleView?id=sfdo.ip_about_contact_standarization_header.htm&release=264.0.0&type=5
+npsp-291	adjacent	Data Integrity	About National Change of Address Updates	https://help.salesforce.com/s/articleView?id=sfdo.ip_about_ncoa_data_integrity.htm&release=264.0.0&type=5
+npsp-292	adjacent	Data Integrity	Before You Install Data Integrity	https://help.salesforce.com/s/articleView?id=sfdo.ip_before_you_install_data_integrity.htm&release=264.0.0&type=5
+npsp-293	adjacent	Data Integrity	Configure Data Integrity	https://help.salesforce.com/s/articleView?id=sfdo.ip_configure_data_integrity.htm&release=264.0.0&type=5
+npsp-294	adjacent	Data Integrity	Configure NPSP Fields for Data Integrity	https://help.salesforce.com/s/articleView?id=sfdo.ip_configure_data_integrity_overview.htm&release=264.0.0&type=5
+npsp-295	adjacent	Data Integrity	Contact Standardization Updates	https://help.salesforce.com/s/articleView?id=sfdo.ip_schedule_contact_standardization_updates.htm&release=264.0.0&type=5
+npsp-296	adjacent	Data Integrity	Data Deletion for Data Integrity	https://help.salesforce.com/s/articleView?id=sfdo.ip_data_deletion.htm&release=264.0.0&type=5
+npsp-297	adjacent	Data Integrity	Data Integrity Documentation	https://help.salesforce.com/s/articleView?id=sfdo.insights_platform.htm&release=264.0.0&type=5
+npsp-298	adjacent	Data Integrity	Data Integrity Introduction	https://help.salesforce.com/s/articleView?id=sfdo.ip_introduction.htm&release=264.0.0&type=5
+npsp-299	adjacent	Data Integrity	How Data Integrity Manages Address Standardization	https://help.salesforce.com/s/articleView?id=sfdo.ip_about_address_stand.htm&release=264.0.0&type=5
+npsp-300	adjacent	Data Integrity	Install Data Integrity	https://help.salesforce.com/s/articleView?id=sfdo.ip_install_data_integrity.htm&release=264.0.0&type=5
+npsp-301	adjacent	Data Integrity	Install Data Integrity	https://help.salesforce.com/s/articleView?id=sfdo.ip_install.htm&release=264.0.0&type=5
+npsp-302	adjacent	Data Integrity	Manage Data Integrity Addresses	https://help.salesforce.com/s/articleView?id=sfdo.ip_manage_data_integrity_addresses.htm&release=264.0.0&type=5
+npsp-303	adjacent	Data Integrity	National Change of Address	https://help.salesforce.com/s/articleView?id=sfdo.ip_national_change_of_address.htm&release=264.0.0&type=5
+npsp-304	adjacent	Data Integrity	Schedule Address Standardization Updates	https://help.salesforce.com/s/articleView?id=sfdo.ip_schedule_addresses.htm&release=264.0.0&type=5
+npsp-305	adjacent	Data Integrity	Schedule National Change Of Address Updates	https://help.salesforce.com/s/articleView?id=sfdo.ip_schedule_ncoa_updates.htm&release=264.0.0&type=5
+npsp-306	adjacent	Data Integrity	See Address Standardization Results	https://help.salesforce.com/s/articleView?id=sfdo.ip_see_address_standardization_results.htm&release=264.0.0&type=5
+npsp-307	adjacent	Data Integrity	See Contact Standardization Results	https://help.salesforce.com/s/articleView?id=sfdo.ip_see_contact_standardization_results.htm&release=264.0.0&type=5
+npsp-308	adjacent	Data Integrity	See Results of National Change of Address Updates	https://help.salesforce.com/s/articleView?id=sfdo.ip_see_results_ncoa_update.htm&release=264.0.0&type=5
+npsp-309	adjacent	Data Integrity	Set Up Duplicate Detection	https://help.salesforce.com/s/articleView?id=sfdo.ip_manage_duplicate_rules.htm&release=264.0.0&type=5
+npsp-310	adjacent	Data Integrity	Set up National Change of Address Provider	https://help.salesforce.com/s/articleView?id=sfdo.ip_set_up_ncoa.htm&release=264.0.0&type=5
+npsp-311	adjacent	Data Integrity	Standardize Addresses	https://help.salesforce.com/s/articleView?id=sfdo.ip_standardize_addresses.htm&release=264.0.0&type=5
+npsp-312	adjacent	Data Integrity	Standardize Contacts	https://help.salesforce.com/s/articleView?id=sfdo.ip_standardize_contacts.htm&release=264.0.0&type=5
+npsp-313	adjacent	Data Model	Fundraising Data Model (developer)	https://developer.salesforce.com/docs/platform/data-models/guide/fundraising.html
+npsp-314	adjacent	Data Model	Fundraising Gift Planning Data Model (developer)	https://developer.salesforce.com/docs/platform/data-models/guide/fundraising-gift-planning.html
+npsp-315	adjacent	Data Model	Fundraising Philanthropic Research Data Model (developer)	https://developer.salesforce.com/docs/platform/data-models/guide/fundraising-philanthropic-research.html
+npsp-316	adjacent	Data Model	Salesforce Data Model Notation	https://developer.salesforce.com/docs/platform/data-models/guide/salesforce-data-model-notation.html
+npsp-317	adjacent	Data Model	The Salesforce Data Model Gallery	https://developer.salesforce.com/docs/platform/data-models/guide/get-started.html
+npsp-318	adjacent	Data Model	Volunteer Management Data Model (developer)	https://developer.salesforce.com/docs/platform/data-models/guide/volunteer-management.html
+npsp-319	adjacent	Einstein for Nonprofits	Configure Einstein for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.efn_configure.htm&release=264.0.0&type=5
+npsp-320	adjacent	Einstein for Nonprofits	Consent Management for Einstein for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.efn_consent_management.htm&release=264.0.0&type=5
+npsp-321	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Architecture	https://help.salesforce.com/s/articleView?id=sfdo.efn_architecture.htm&release=264.0.0&type=5
+npsp-322	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Configuration	https://help.salesforce.com/s/articleView?id=sfdo.efn_configuration.htm&release=264.0.0&type=5
+npsp-323	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Data Deletion	https://help.salesforce.com/s/articleView?id=sfdo.efn_data_deletion.htm&release=264.0.0&type=5
+npsp-324	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Data Portability	https://help.salesforce.com/s/articleView?id=sfdo.efn_data_portability.htm&release=264.0.0&type=5
+npsp-325	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Installation	https://help.salesforce.com/s/articleView?id=sfdo.efn_installation.htm&release=264.0.0&type=5
+npsp-326	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Introduction	https://help.salesforce.com/s/articleView?id=sfdo.efn_introduction.htm&release=264.0.0&type=5
+npsp-327	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Managed Package	https://help.salesforce.com/s/articleView?id=sfdo.einstein_for_nonprofits.htm&release=264.0.0&type=5
+npsp-328	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Predictive Insights With Backup Models	https://help.salesforce.com/s/articleView?id=sfdo.efn_predictive_insights_using_backup_models_for_efn.htm&release=264.0.0&type=5
+npsp-329	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Predictive Insights With EPB	https://help.salesforce.com/s/articleView?id=sfdo.efn_predictive_insights_using_epb_for_efn.htm&release=264.0.0&type=5
+npsp-330	adjacent	Einstein for Nonprofits	Einstein for Nonprofits Product Info for GDPR	https://help.salesforce.com/s/articleView?id=sfdo.efn_product_info_for_gdpr.htm&release=264.0.0&type=5
+npsp-331	adjacent	Einstein for Nonprofits	GDPR for Einstein for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.efn_gdpr.htm&release=264.0.0&type=5
+npsp-332	adjacent	Einstein for Nonprofits	Install Einstein for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.efn_install.htm&release=264.0.0&type=5
+npsp-333	adjacent	Einstein for Nonprofits	Latest Einstein for Nonprofits and Salesforce Releases	https://help.salesforce.com/s/articleView?id=sfdo.efn_and_salesforce_releases.htm&release=264.0.0&type=5
+npsp-334	adjacent	Einstein for Nonprofits	Overview of Einstein for Nonprofits	https://help.salesforce.com/s/articleView?id=sfdo.efn_overview.htm&release=264.0.0&type=5
+npsp-335	adjacent	Einstein for Nonprofits	Predictive Insight Input Fields	https://help.salesforce.com/s/articleView?id=sfdo.efn_predictive_insight_input_fields.htm&release=264.0.0&type=5
+npsp-336	adjacent	Einstein for Nonprofits	Predictive Insights using Backup Models	https://help.salesforce.com/s/articleView?id=sfdo.efn_predictive_insights_using_backup_models.htm&release=264.0.0&type=5
+npsp-337	adjacent	Einstein for Nonprofits	Predictive Insights using Einstein Prediction Builder	https://help.salesforce.com/s/articleView?id=sfdo.efn_predictive_insights_using_epb.htm&release=264.0.0&type=5
+npsp-338	adjacent	Einstein for Nonprofits	Set Up Backup Models	https://help.salesforce.com/s/articleView?id=sfdo.efn_set_up_backup_models.htm&release=264.0.0&type=5
+npsp-339	adjacent	Einstein for Nonprofits	Set up Predictive Insights using EPB	https://help.salesforce.com/s/articleView?id=sfdo.efn_set_up_predictive_insights_using_epb.htm&release=264.0.0&type=5
+npsp-340	adjacent	Einstein for Nonprofits	Success for Your Nonprofit	https://help.salesforce.com/s/articleView?id=sfdo.efn_success_for_your_nonprofit.htm&release=264.0.0&type=5
+npsp-341	adjacent	Einstein for Nonprofits	Understand Backup Models Results	https://help.salesforce.com/s/articleView?id=sfdo.efn_backup_models_results.htm&release=264.0.0&type=5
+npsp-342	adjacent	Elevate	Close Recurring Donations In Elevate	https://help.salesforce.com/s/articleView?id=sfdo.el_244_rn_close_recurring_donations_in_elevate.htm&release=264.0.0&type=5
+npsp-343	adjacent	Elevate	Elevate Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.elevate_release_notes.htm&release=264.0.0&type=5
+npsp-344	adjacent	Elevate	Elevate Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.elevate_release_notes_242.htm&release=264.0.0&type=5
+npsp-345	adjacent	Elevate	Elevate Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.elevate_release_notes_244.htm&release=264.0.0&type=5
+npsp-346	adjacent	Elevate	Elevate Retiring on October 1, 2024	https://help.salesforce.com/s/articleView?id=sfdo.el_244_rn_elevate_retiring_october_1_2024.htm&release=264.0.0&type=5
+npsp-347	adjacent	Elevate	Elevate Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.elevate_release_notes_240.htm&release=264.0.0&type=5
+npsp-348	adjacent	Elevate	Speed Up Payment and Recurring Donation Exports	https://help.salesforce.com/s/articleView?id=sfdo.el_244_rn_payment_exports.htm&release=264.0.0&type=5
+npsp-349	adjacent	General	Manage Your Programs with NPSP and Program Management Module (PMM)	https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_progs_pmm.htm&release=264.0.0&type=5
+npsp-350	adjacent	General	Use Program Management Module with Student Success Hub	https://help.salesforce.com/s/articleView?id=sfdo.ssh_pmm_use.htm&release=264.0.0&type=5
+npsp-351	adjacent	Gift Entry Manager	Configure Opportunities	https://help.salesforce.com/s/articleView?id=sfdo.gem_configure_opportunities.htm&release=264.0.0&type=5
+npsp-352	adjacent	Gift Entry Manager	Create and Manage Gifts	https://help.salesforce.com/s/articleView?id=sfdo.gem_create_manage_gifts_intro.htm&release=264.0.0&type=5
+npsp-353	adjacent	Gift Entry Manager	Customize the Single Gift Entry Form	https://help.salesforce.com/s/articleView?id=sfdo.gem_customize_single_gift_entry_form.htm&release=264.0.0&type=5
+npsp-354	adjacent	Gift Entry Manager	Enable Customizable Rollups	https://help.salesforce.com/s/articleView?id=sfdo.gem_enable_customizable_rollups.htm&release=264.0.0&type=5
+npsp-355	adjacent	Gift Entry Manager	Get to Know the Single Gift Entry Form	https://help.salesforce.com/s/articleView?id=sfdo.gem_get_to_know_single_gift_entry_form.htm&release=264.0.0&type=5
+npsp-356	adjacent	Gift Entry Manager	Get Your Org Up to Speed	https://help.salesforce.com/s/articleView?id=sfdo.gem_get_org_up_to_speed.htm&release=264.0.0&type=5
+npsp-357	adjacent	Gift Entry Manager	Gift Entry Management	https://help.salesforce.com/s/articleView?id=sfdo.gift_entry_manager_2.htm&release=264.0.0&type=5
+npsp-358	adjacent	Gift Entry Manager	Gifts as Opportunities	https://help.salesforce.com/s/articleView?id=sfdo.gem_gifts_as_opportunities.htm&release=264.0.0&type=5
+npsp-359	adjacent	Gift Entry Manager	How GEM Can Make a Difference for Your Institution	https://help.salesforce.com/s/articleView?id=sfdo.gem_can_make_a_difference.htm&release=264.0.0&type=5
+npsp-360	adjacent	Gift Entry Manager	Launch Gift Entry Manager	https://help.salesforce.com/s/articleView?id=sfdo.gem_launch_gift_entry_manager.htm&release=264.0.0&type=5
+npsp-361	adjacent	Gift Entry Manager	Manage Gifts	https://help.salesforce.com/s/articleView?id=sfdo.gem_manage_gifts.htm&release=264.0.0&type=5
+npsp-362	adjacent	Gift Entry Manager	Other GEM Settings	https://help.salesforce.com/s/articleView?id=sfdo.gem_other_setting_considerations.htm&release=264.0.0&type=5
+npsp-363	adjacent	Gift Entry Manager	Set Up General Accounting Units for Allocations	https://help.salesforce.com/s/articleView?id=sfdo.gem_set_up_general_acct_units_allocs.htm&release=264.0.0&type=5
+npsp-364	adjacent	Gift Entry Manager	Set Up Payment Methods	https://help.salesforce.com/s/articleView?id=sfdo.gem_set_up_payment_methods.htm&release=264.0.0&type=5
+npsp-365	adjacent	Gift Entry Manager	Set Up Security Controls	https://help.salesforce.com/s/articleView?id=sfdo.gem_set_up_security_controls.htm&release=264.0.0&type=5
+npsp-366	adjacent	Gift Entry Manager	What's Included in the GEM Package	https://help.salesforce.com/s/articleView?id=sfdo.gem_whats_included_in_pkg.htm&release=264.0.0&type=5
+npsp-367	adjacent	Grants Management	Configure the Home Page	https://help.salesforce.com/s/articleView?id=sfdo.gm_configure_home_page.htm&release=264.0.0&type=5
+npsp-368	adjacent	Grants Management	Create a Multi-Section Application	https://help.salesforce.com/s/articleView?id=sfdo.gm_create_multi_section_app.htm&release=264.0.0&type=5
+npsp-369	adjacent	Grants Management	Flows	https://help.salesforce.com/s/articleView?id=sfdo.gm_flows.htm&release=264.0.0&type=5
+npsp-370	adjacent	Grants Management	Get Grants Management	https://help.salesforce.com/s/articleView?id=sfdo.gm_get.htm&release=264.0.0&type=5
+npsp-371	adjacent	Grants Management	Get to Know the Data Model	https://help.salesforce.com/s/articleView?id=sfdo.gm_get_to_know_the_data_model.htm&release=264.0.0&type=5
+npsp-372	adjacent	Grants Management	GM Compare Grants Management with Outbound Funds	https://help.salesforce.com/s/articleView?id=sfdo.gm_compare_gms_with_ofm.htm&release=264.0.0&type=5
+npsp-373	adjacent	Grants Management	GM Create the Site	https://help.salesforce.com/s/articleView?id=sfdo.gm_create_portal.htm&release=264.0.0&type=5
+npsp-374	adjacent	Grants Management	GM Data Deletion	https://help.salesforce.com/s/articleView?id=sfdo.gm_data_deletion.htm&release=264.0.0&type=5
+npsp-375	adjacent	Grants Management	Grants Management (Managed Package) Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.grants_management_mp_release_notes.htm&release=264.0.0&type=5
+npsp-376	adjacent	Grants Management	Grants Management Managed Package	https://help.salesforce.com/s/articleView?id=sfdo.grants_management.htm&release=264.0.0&type=5
+npsp-377	adjacent	Grants Management	Grants Management: Send Invitations to Collaborators (Sample)	https://help.salesforce.com/s/articleView?id=sfdo.gm_send_invitations_to_collaborators.htm&release=264.0.0&type=5
+npsp-378	adjacent	Grants Management	Install Grants Management	https://help.salesforce.com/s/articleView?id=sfdo.gm_install_parent.htm&release=264.0.0&type=5
+npsp-379	adjacent	Grants Management	Manage Funding Requests	https://help.salesforce.com/s/articleView?id=sfdo.gm_manage_funding_requests.htm&release=264.0.0&type=5
+npsp-380	adjacent	Grants Management	Manage Requirements	https://help.salesforce.com/s/articleView?id=sfdo.gm_manage_requirements.htm&release=264.0.0&type=5
+npsp-381	adjacent	Grants Management	Post Installation Tasks	https://help.salesforce.com/s/articleView?id=sfdo.gm_post_install.htm&release=264.0.0&type=5
+npsp-382	adjacent	Grants Management	Use Grants Management	https://help.salesforce.com/s/articleView?id=sfdo.gm_use.htm&release=264.0.0&type=5
+npsp-383	adjacent	Marketing Cloud for Nonprofits	Marketing Cloud Engagement for Nonprofits Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.marketing_cloud_for_nonprofits_release_note_242s.htm&release=264.0.0&type=5
+npsp-384	adjacent	Marketing Cloud for Nonprofits	Marketing Cloud Engagement with Your Products	https://help.salesforce.com/s/articleView?id=sfdo.mcngo_integration.htm&release=264.0.0&type=5
+npsp-385	adjacent	Migration to Nonprofit Cloud	Case Management	https://help.salesforce.com/s/articleView?id=sfdo.npc_case_management_release_notes_242.htm&release=264.0.0&type=5
+npsp-386	adjacent	Migration to Nonprofit Cloud	Case Management for Nonprofit Cloud Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.npc_cm_release_notes_244.htm&release=264.0.0&type=5
+npsp-387	adjacent	Migration to Nonprofit Cloud	Nonprofit Cloud for Case Management	https://help.salesforce.com/s/articleView?id=sfdo.npc_cm_release_notes_246.htm&release=264.0.0&type=5
+npsp-388	adjacent	Outbound Funds Module	Data Deletion for OFM	https://help.salesforce.com/s/articleView?id=sfdo.ofm_data_deletion.htm&release=264.0.0&type=5
+npsp-389	adjacent	Outbound Funds Module	Get Outbound Funds Module	https://help.salesforce.com/s/articleView?id=sfdo.ofm_get.htm&release=264.0.0&type=5
+npsp-390	adjacent	Outbound Funds Module	Install Outbound Funds Module	https://help.salesforce.com/s/articleView?id=sfdo.ofm_install.htm&release=264.0.0&type=5
+npsp-391	adjacent	Outbound Funds Module	Manage Funding Requests	https://help.salesforce.com/s/articleView?id=sfdo.ofm_manage_funding_requests.htm&release=264.0.0&type=5
+npsp-392	adjacent	Outbound Funds Module	OFM Compare Grants Management with Outbound Funds	https://help.salesforce.com/s/articleView?id=sfdo.ofm_compare_gms_with_ofm.htm&release=264.0.0&type=5
+npsp-393	adjacent	Outbound Funds Module	Out of the Box Reports	https://help.salesforce.com/s/articleView?id=sfdo.ofm_reporting_out_of_the_box.htm&release=264.0.0&type=5
+npsp-394	adjacent	Outbound Funds Module	Outbound Funds Module (Managed Package) Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.outbound_funds_mp_release_notes.htm&release=264.0.0&type=5
+npsp-395	adjacent	Outbound Funds Module	Outbound Funds Module Managed Package	https://help.salesforce.com/s/articleView?id=sfdo.outbound_funds_module.htm&release=264.0.0&type=5
+npsp-396	adjacent	Outbound Funds Module	Post-Installation Tasks	https://help.salesforce.com/s/articleView?id=sfdo.ofm_post_installation_tasks_npsp.htm&release=264.0.0&type=5
+npsp-397	adjacent	Outbound Funds Module	Use Outbound Funds Module	https://help.salesforce.com/s/articleView?id=sfdo.ofm_use_2.htm&release=264.0.0&type=5
+npsp-398	adjacent	Outbound Funds Module	Use Outbound Funds Module	https://help.salesforce.com/s/articleView?id=sfdo.ofm_use.htm&release=264.0.0&type=5
+npsp-399	adjacent	Program Management Module	Configure Access to Program Management Module	https://help.salesforce.com/s/articleView?id=sfdo.pmm_configure_access.htm&release=264.0.0&type=5
+npsp-400	adjacent	Program Management Module	Configure Program Management Module	https://help.salesforce.com/s/articleView?id=sfdo.pmm_configure.htm&release=264.0.0&type=5
+npsp-401	adjacent	Program Management Module	Configure Service Schedules	https://help.salesforce.com/s/articleView?id=sfdo.pmm_service_schedules_overview.htm&release=264.0.0&type=5
+npsp-402	adjacent	Program Management Module	Create Sharing Rules	https://help.salesforce.com/s/articleView?id=sfdo.pmm_create_shar_rules.htm&release=264.0.0&type=5
+npsp-403	adjacent	Program Management Module	Customize Bulk Service Deliveries	https://help.salesforce.com/s/articleView?id=sfdo.pmm_customize_bulk_service_deliveries.htm&release=264.0.0&type=5
+npsp-404	adjacent	Program Management Module	Data Deletion for PMM	https://help.salesforce.com/s/articleView?id=sfdo.pmm_data_deletion.htm&release=264.0.0&type=5
+npsp-405	adjacent	Program Management Module	Get Program Management Module	https://help.salesforce.com/s/articleView?id=sfdo.pmm_get.htm&release=264.0.0&type=5
+npsp-406	adjacent	Program Management Module	Install Program Management Module	https://help.salesforce.com/s/articleView?id=sfdo.pmm_install.htm&release=264.0.0&type=5
+npsp-407	adjacent	Program Management Module	Learn About Program Management Module	https://help.salesforce.com/s/articleView?id=sfdo.pmm_learn.htm&release=264.0.0&type=5
+npsp-408	adjacent	Program Management Module	Manage Your Programs with Program Management Module (PMM)	https://help.salesforce.com/s/articleView?id=sfdo.pmm_overview.htm&release=264.0.0&type=5
+npsp-409	adjacent	Program Management Module	Permission Sets	https://help.salesforce.com/s/articleView?id=sfdo.pmm_configure_permission_sets.htm&release=264.0.0&type=5
+npsp-410	adjacent	Program Management Module	PMM and NPSP	https://help.salesforce.com/s/articleView?id=sfdo.pmm_npsp.htm&release=264.0.0&type=5
+npsp-411	adjacent	Program Management Module	PMM Create Program Cohorts	https://help.salesforce.com/s/articleView?id=sfdo.pmm_create_program_cohorts.htm&release=264.0.0&type=5
+npsp-412	adjacent	Program Management Module	PMM Create Program Engagements	https://help.salesforce.com/s/articleView?id=sfdo.pmm_work_with_program_engagements.htm&release=264.0.0&type=5
+npsp-413	adjacent	Program Management Module	PMM Create Programs	https://help.salesforce.com/s/articleView?id=sfdo.pmm_work_with_programs.htm&release=264.0.0&type=5
+npsp-414	adjacent	Program Management Module	PMM Create Services and Service Deliveries	https://help.salesforce.com/s/articleView?id=sfdo.pmm_create_svcs_and_svc_dels.htm&release=264.0.0&type=5
+npsp-415	adjacent	Program Management Module	PMM Customize Create Service Delivery Fields on Bulk Service Delivery Tool (BSDT)	https://help.salesforce.com/s/articleView?id=sfdo.pmm_configure_service_deliveries_for_your_data_tracking_needs.htm&release=264.0.0&type=5
+npsp-416	adjacent	Program Management Module	PMM Enable Mass Program Engagement Creation	https://help.salesforce.com/s/articleView?id=sfdo.pmm_mass_create_program_engagements.htm&release=264.0.0&type=5
+npsp-417	adjacent	Program Management Module	PMM Entity Relationship Diagram	https://help.salesforce.com/s/articleView?id=sfdo.pmm_erd.htm&release=264.0.0&type=5
+npsp-418	adjacent	Program Management Module	PMM Objects and Fields	https://help.salesforce.com/s/articleView?id=sfdo.pmm_data_dictionary.htm&release=264.0.0&type=5
+npsp-419	adjacent	Program Management Module	PMM Reports and Dashboards	https://help.salesforce.com/s/articleView?id=sfdo.pmm_reports_and_dashboards.htm&release=264.0.0&type=5
+npsp-420	adjacent	Program Management Module	PMM Shield Platform Encryption Compatibility	https://help.salesforce.com/s/articleView?id=sfdo.pmm_shield_platform_encryption_compatibility.htm&release=264.0.0&type=5
+npsp-421	adjacent	Program Management Module	PMM Tableau Advanced Reporting	https://help.salesforce.com/s/articleView?id=sfdo.pmm_tableau_advanced_reporting.htm&release=264.0.0&type=5
+npsp-422	adjacent	Program Management Module	PMM with Experience Cloud	https://help.salesforce.com/s/articleView?id=sfdo.pmm_with_experience_cloud.htm&release=264.0.0&type=5
+npsp-423	adjacent	Program Management Module	Program Management Module Architecture	https://help.salesforce.com/s/articleView?id=sfdo.pmm_architecture.htm&release=264.0.0&type=5
+npsp-424	adjacent	Program Management Module	Program Management Module Managed Package	https://help.salesforce.com/s/articleView?id=sfdo.program_management_module.htm&release=264.0.0&type=5
+npsp-425	adjacent	Program Management Module	Program Management Module Programs	https://help.salesforce.com/s/articleView?id=sfdo.pmm_programs.htm&release=264.0.0&type=5
+npsp-426	adjacent	Program Management Module	Program Management Module Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.program_management_module_release_notes_244.htm&release=264.0.0&type=5
+npsp-427	adjacent	Program Management Module	Program Management Module Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.program_management_module_release_notes_242.htm&release=264.0.0&type=5
+npsp-428	adjacent	Program Management Module	Program Management Module Reporting	https://help.salesforce.com/s/articleView?id=sfdo.pmm_reporting_and_analytics.htm&release=264.0.0&type=5
+npsp-429	adjacent	Program Management Module	Program Management Module Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.program_management_module_release_notes_240.htm&release=264.0.0&type=5
+npsp-430	adjacent	Program Management Module	Required Post-Installation Tasks	https://help.salesforce.com/s/articleView?id=sfdo.pmm_postinstall.htm&release=264.0.0&type=5
+npsp-431	adjacent	Release Notes	Data Integrity Summer '22 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_ip_data_integrity_release_notes_238.htm&release=264.0.0&type=5
+npsp-432	adjacent	Release Notes	Data Integrity Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.data_integrity_release_notes_240.htm&release=264.0.0&type=5
+npsp-433	adjacent	Release Notes	Elevate Summer '22 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_el_elevate_release_notes_238.htm&release=264.0.0&type=5
+npsp-434	adjacent	Release Notes	Grants Management Summer '22 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_gm_grants_management_release_notes_238.htm&release=264.0.0&type=5
+npsp-435	adjacent	Release Notes	Program Management Module Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.rn_pmm_program_management_module_release_notes_238.htm&release=264.0.0&type=5
+npsp-436	adjacent	Volunteers for Salesforce	Activate Your Site	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_website_activate.htm&release=264.0.0&type=5
+npsp-437	adjacent	Volunteers for Salesforce	Configure Data Access for Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_configure_data_access.htm&release=264.0.0&type=5
+npsp-438	adjacent	Volunteers for Salesforce	Configure Email Notifications and Email Templates	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_config_email.htm&release=264.0.0&type=5
+npsp-439	adjacent	Volunteers for Salesforce	Configure Email Notifications for Website Integration	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_config_email_notifs_webs_integ.htm&release=264.0.0&type=5
+npsp-440	adjacent	Volunteers for Salesforce	Configure Fields in Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_config_fields.htm&release=264.0.0&type=5
+npsp-441	adjacent	Volunteers for Salesforce	Configure Scheduling of Recurring Jobs and Volunteers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_config_recurring_jobs_vols.htm&release=264.0.0&type=5
+npsp-442	adjacent	Volunteers for Salesforce	Configure Volunteer Skills and Availability Picklists	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_config_skills_availability.htm&release=264.0.0&type=5
+npsp-443	adjacent	Volunteers for Salesforce	Configure Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_configure.htm&release=264.0.0&type=5
+npsp-444	adjacent	Volunteers for Salesforce	Create a Campaign	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_create_campaign.htm&release=264.0.0&type=5
+npsp-445	adjacent	Volunteers for Salesforce	Create a Campaign	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_recurring_create_campaign.htm&release=264.0.0&type=5
+npsp-446	adjacent	Volunteers for Salesforce	Create Job Shifts	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_create_shifts.htm&release=264.0.0&type=5
+npsp-447	adjacent	Volunteers for Salesforce	Customize the Volunteer Job Listing Page	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_customize_job_listings.htm&release=264.0.0&type=5
+npsp-448	adjacent	Volunteers for Salesforce	Customize the Volunteer Report Hours Page	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_customize_volunteer_report_hours.htm&release=264.0.0&type=5
+npsp-449	adjacent	Volunteers for Salesforce	Decide Which Pages to Add to Your Website	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_website_decide_pages.htm&release=264.0.0&type=5
+npsp-450	adjacent	Volunteers for Salesforce	Engage Volunteers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_engage_volunteers.htm&release=264.0.0&type=5
+npsp-451	adjacent	Volunteers for Salesforce	Engage Volunteers on your Website	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_website.htm&release=264.0.0&type=5
+npsp-452	adjacent	Volunteers for Salesforce	For Developers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_for_developers.htm&release=264.0.0&type=5
+npsp-453	adjacent	Volunteers for Salesforce	General Volunteers for Salesforce Information	https://help.salesforce.com/s/articleView?id=sfdo.v4s_gen_info.htm&release=264.0.0&type=5
+npsp-454	adjacent	Volunteers for Salesforce	Get Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_get.htm&release=264.0.0&type=5
+npsp-455	adjacent	Volunteers for Salesforce	Get Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_get.htm&release=264.0.0&type=5
+npsp-456	adjacent	Volunteers for Salesforce	Install or Upgrade Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_install.htm&release=264.0.0&type=5
+npsp-457	adjacent	Volunteers for Salesforce	Introduction	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_website.htm&release=264.0.0&type=5
+npsp-458	adjacent	Volunteers for Salesforce	Introduction	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_before_config.htm&release=264.0.0&type=5
+npsp-459	adjacent	Volunteers for Salesforce	Learn About Volunteers for Salesforce	https://help.salesforce.com/s/articleView?id=sfdo.v4s_learn.htm&release=264.0.0&type=5
+npsp-460	adjacent	Volunteers for Salesforce	Manage Volunteers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_track_vols.htm&release=264.0.0&type=5
+npsp-461	adjacent	Volunteers for Salesforce	Manage Volunteers for Salesforce Events	https://help.salesforce.com/s/articleView?id=sfdo.v4s_manage_events.htm&release=264.0.0&type=5
+npsp-462	adjacent	Volunteers for Salesforce	Manage, Track, and Assign Volunteers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_manage_volunteers.htm&release=264.0.0&type=5
+npsp-463	adjacent	Volunteers for Salesforce	Plan a One-Time Event	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_one_time_event.htm&release=264.0.0&type=5
+npsp-464	adjacent	Volunteers for Salesforce	Recurring Volunteers for Salesforce Event	https://help.salesforce.com/s/articleView?id=sfdo.v4s_recurr_events.htm&release=264.0.0&type=5
+npsp-465	adjacent	Volunteers for Salesforce	Set Up a Volunteers for Salesforce Website	https://help.salesforce.com/s/articleView?id=sfdo.v4s_set_up_web.htm&release=264.0.0&type=5
+npsp-466	adjacent	Volunteers for Salesforce	Set Up Your Salesforce Site	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_website_create_activate_site.htm&release=264.0.0&type=5
+npsp-467	adjacent	Volunteers for Salesforce	Set Up Your Volunteers for Salesforce Website	https://help.salesforce.com/s/articleView?id=sfdo.v4s_make_part_web.htm&release=264.0.0&type=5
+npsp-468	adjacent	Volunteers for Salesforce	Stay in Touch with your Volunteers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_stay_in_touch.htm&release=264.0.0&type=5
+npsp-469	adjacent	Volunteers for Salesforce	Test and Review Configurations	https://help.salesforce.com/s/articleView?id=sfdo.v4s_test.htm&release=264.0.0&type=5
+npsp-470	adjacent	Volunteers for Salesforce	Test Load the Volunteers for Salesforce Signup Page on Your Site	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_website_test_load.htm&release=264.0.0&type=5
+npsp-471	adjacent	Volunteers for Salesforce	Track and Identify Your Volunteers	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_track.htm&release=264.0.0&type=5
+npsp-472	adjacent	Volunteers for Salesforce	Track Volunteer Participation with Reports and Dashboards	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_reports_dashboards.htm&release=264.0.0&type=5
+npsp-473	adjacent	Volunteers for Salesforce	Volunteers for Salesforce (Managed Package) Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.volunteers_for_salesforce_mp_release_notes.htm&release=264.0.0&type=5
+npsp-474	adjacent	Volunteers for Salesforce	Volunteers for Salesforce and Your Salesforce Instance	https://help.salesforce.com/s/articleView?id=sfdo.v4s_user_intro_salesforce.htm&release=264.0.0&type=5
+npsp-475	adjacent	Volunteers for Salesforce	Volunteers for Salesforce FAQ	https://help.salesforce.com/s/articleView?id=sfdo.v4s_faq.htm&release=264.0.0&type=5
+npsp-476	adjacent	Volunteers for Salesforce	Volunteers for Salesforce Feature Telemetry	https://help.salesforce.com/s/articleView?id=sfdo.v4s_feature_telemetry.htm&release=264.0.0&type=5
+npsp-477	adjacent	Volunteers for Salesforce	Volunteers for Salesforce Managed Package	https://help.salesforce.com/s/articleView?id=sfdo.volunteers_for_salesforce.htm&release=264.0.0&type=5
+npsp-478	adjacent	Volunteers for Salesforce	Volunteers for Salesforce Objects and Fields	https://help.salesforce.com/s/articleView?id=sfdo.v4s_data_dictionary.htm&release=264.0.0&type=5
+npsp-479	adjacent	Volunteers for Salesforce	Volunteers for Salesforce Winter '23 Release Notes	https://help.salesforce.com/s/articleView?id=sfdo.volunteers_for_salesforce_release_notes_240.htm&release=264.0.0&type=5
+npsp-480	adjacent	Volunteers for Salesforce	Website Integration—A Tag Team Event	https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_website_integration.htm&release=264.0.0&type=5
