@@ -1,0 +1,395 @@
+{
+  "name": "NPSP documentation index",
+  "version": "1",
+  "note": "Index only. Full text is hosted by Salesforce; fetch from the url.",
+  "count": 43,
+  "entries": [
+    {
+      "id": "npsp-001",
+      "area": "NPSP Overview",
+      "title": "Nonprofit Success Pack (NPSP) Managed Package",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.nonprofit_success_pack.htm&release=264.0.0&type=5",
+      "summary": "Landing page for the NPSP managed package and its documentation.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-002",
+      "area": "NPSP Overview",
+      "title": "NPSP FAQ",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_faq.htm&release=264.0.0&type=5",
+      "summary": "What NPSP is, licensing, open-source status, and where to get help.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-003",
+      "area": "NPSP Overview",
+      "title": "Get Started with Salesforce for Nonprofits",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_get_started_with_nonprofit_cloud.htm&release=264.0.0&type=5",
+      "summary": "Editions, licensing, and NPSP compared with Program Management Module.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-004",
+      "area": "NPSP Overview",
+      "title": "Salesforce Fundamentals for NPSP",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_salesforce_fundamentals.htm&release=264.0.0&type=5",
+      "summary": "Training and help resources for learning NPSP.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-005",
+      "area": "Install and Upgrade",
+      "title": "Install or Upgrade NPSP",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_install_or_upgrade.htm&release=264.0.0&type=5",
+      "summary": "Hub page linking install, upgrade, configuration, and uninstall articles.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-006",
+      "area": "Install and Upgrade",
+      "title": "Install NPSP",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_install.htm&release=264.0.0&type=5",
+      "summary": "Trial and new-install paths, common installation errors, and version FAQ.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-007",
+      "area": "Install and Upgrade",
+      "title": "Which Version of NPSP Am I Using?",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_which_version_am_i_using.htm&release=264.0.0&type=5",
+      "summary": "How to identify NPSP 2.x (Starter Pack) versus 3.x.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-008",
+      "area": "Install and Upgrade",
+      "title": "Find Your NPSP Installation Date and Version",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_find_your_installation_date.htm&release=264.0.0&type=5",
+      "summary": "Locating the install date and version in Installed Packages.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-009",
+      "area": "Install and Upgrade",
+      "title": "Upgrade to NPSP from a Previous Version",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_upgrade_from_a_previous_version.htm&release=264.0.0&type=5",
+      "summary": "Upgrade guide overview; links to a PDF upgrade guide.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-010",
+      "area": "Install and Upgrade",
+      "title": "Convert to the NPSP Household Account Model",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_convert_to_household_acct_model.htm&release=264.0.0&type=5",
+      "summary": "Converting an upgraded org to the Household Account model.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-011",
+      "area": "Install and Upgrade",
+      "title": "Uninstall NPSP",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_uninstall.htm&release=264.0.0&type=5",
+      "summary": "Removing the six related NPSP packages; admin or partner task.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-012",
+      "area": "Configuration",
+      "title": "Required Configuration",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_required_config.htm&release=264.0.0&type=5",
+      "summary": "Configuration steps required after an installer-based install.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-013",
+      "area": "Configuration",
+      "title": "Recommended Configuration",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_recommended_config.htm&release=264.0.0&type=5",
+      "summary": "Optional setup such as the NPSP Lightning app.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-014",
+      "area": "Configuration",
+      "title": "Configure Your NPSP Organization",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_your_org.htm&release=264.0.0&type=5",
+      "summary": "Permissions, configuration, and post-install steps.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-015",
+      "area": "Configuration",
+      "title": "Configure NPSP Features",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_features.htm&release=264.0.0&type=5",
+      "summary": "Index of admin articles for each NPSP feature.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-016",
+      "area": "Configuration",
+      "title": "Advanced NPSP Configurations",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_advanced_configuration.htm&release=264.0.0&type=5",
+      "summary": "Managing or disabling TDTM trigger handlers and deploying custom code.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-017",
+      "area": "Configuration",
+      "title": "Optional NPSP Customizations",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_optional_customizations.htm&release=264.0.0&type=5",
+      "summary": "Contact categories, badges, anonymous donors, and donor portal components.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-018",
+      "area": "Administration",
+      "title": "General NPSP Administration",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_general_admin.htm&release=264.0.0&type=5",
+      "summary": "Account model, custom labels, scheduled jobs, batch processing, and data management.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-019",
+      "area": "Donations",
+      "title": "Manage Donation Payments",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_manage_donations_payments.htm&release=264.0.0&type=5",
+      "summary": "Hub for donations, gift entry, pledges, allocations, and acknowledgments.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-020",
+      "area": "Donations",
+      "title": "Configure Gift Entry",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_gift_entry.htm&release=264.0.0&type=5",
+      "summary": "Permissions and default field mappings for Gift Entry.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-021",
+      "area": "Data Import",
+      "title": "Configure NPSP Data Importer",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_data_importer.htm&release=264.0.0&type=5",
+      "summary": "Setup for importing spreadsheet data, including object and field permissions.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-022",
+      "area": "Data Import",
+      "title": "Configure NPSP Data Importer Options",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_configure_di_options.htm&release=264.0.0&type=5",
+      "summary": "Batch size, duplicate matching, and Unique ID field naming rules.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-023",
+      "area": "Data Import",
+      "title": "Standard NPSP Data Import Fields",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_standard_di_fields.htm&release=264.0.0&type=5",
+      "summary": "Field-by-field reference for the NPSP Data Import staging object.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-024",
+      "area": "Data Import",
+      "title": "Customize Advanced Mapping",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_use_advanced_mapping.htm&release=264.0.0&type=5",
+      "summary": "Mapping custom fields from the Data Import object to target objects.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-025",
+      "area": "Data Import",
+      "title": "Advanced Mappings for Elevate",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_elevate_adv_mappings.htm&release=264.0.0&type=5",
+      "summary": "Source-to-target mapping table for Elevate payment fields.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-026",
+      "area": "Data Import",
+      "title": "Map Custom Fields Using Help Text (Legacy)",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_map_using_help_text.htm&release=264.0.0&type=5",
+      "summary": "Legacy Help Text mapping method for Data Import fields.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-027",
+      "area": "Data Import",
+      "title": "Troubleshoot Help Text Mappings (Legacy)",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_troubleshoot_ht_mappings.htm&release=264.0.0&type=5",
+      "summary": "Common errors in legacy Help Text mappings.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-028",
+      "area": "Data Integrity",
+      "title": "Data Integrity Architecture",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.ip_architecture_data_integrity.htm&release=264.0.0&type=5",
+      "summary": "How address and contact status fields interact with Data Integrity features.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-029",
+      "area": "Data Integrity",
+      "title": "Configure NPSP Fields for Data Integrity",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.ip_configure_data_integrity_overview.htm&release=264.0.0&type=5",
+      "summary": "Adding NPSP address fields to layouts and granting field access.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-030",
+      "area": "Data Model",
+      "title": "NPSP Objects and Relationships",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_data_dictionary.htm&release=264.0.0&type=5",
+      "summary": "Pointer page to the NPSP data model diagram; no field-level detail.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-031",
+      "area": "Data Model",
+      "title": "Nonprofit Success Pack Data Model (developer)",
+      "release": "current",
+      "url": "https://developer.salesforce.com/docs/platform/data-models/guide/nonprofit-success-pack.html",
+      "summary": "Entity-relationship diagram and object list for NPSP. Diagram is an image; object list is text.",
+      "source": "Salesforce Developer (data-models)"
+    },
+    {
+      "id": "npsp-032",
+      "area": "Data Model",
+      "title": "Salesforce Data Model Notation (developer)",
+      "release": "current",
+      "url": "https://developer.salesforce.com/docs/platform/data-models/guide/salesforce-data-model-notation.md",
+      "summary": "Explains how to read the Salesforce data model diagrams.",
+      "source": "Salesforce Developer (data-models)"
+    },
+    {
+      "id": "npsp-033",
+      "area": "Related Data Models",
+      "title": "Fundraising Data Model (developer)",
+      "release": "current",
+      "url": "https://developer.salesforce.com/docs/platform/data-models/guide/fundraising.html",
+      "summary": "Gifts, transactions, and commitments for fundraising (Nonprofit Cloud).",
+      "source": "Salesforce Developer (data-models)"
+    },
+    {
+      "id": "npsp-034",
+      "area": "Related Data Models",
+      "title": "Fundraising Gift Planning Data Model (developer)",
+      "release": "current",
+      "url": "https://developer.salesforce.com/docs/platform/data-models/guide/fundraising-gift-planning.html",
+      "summary": "Planned gifts, stewardship, and gift agreements.",
+      "source": "Salesforce Developer (data-models)"
+    },
+    {
+      "id": "npsp-035",
+      "area": "Related Data Models",
+      "title": "Fundraising Philanthropic Research Data Model (developer)",
+      "release": "current",
+      "url": "https://developer.salesforce.com/docs/platform/data-models/guide/fundraising-philanthropic-research.html",
+      "summary": "Research on people and organizations to build relationships.",
+      "source": "Salesforce Developer (data-models)"
+    },
+    {
+      "id": "npsp-036",
+      "area": "Related Data Models",
+      "title": "Volunteer Management Data Model (developer)",
+      "release": "current",
+      "url": "https://developer.salesforce.com/docs/platform/data-models/guide/volunteer-management.html",
+      "summary": "Volunteer programs, metrics, and engagement entities.",
+      "source": "Salesforce Developer (data-models)"
+    },
+    {
+      "id": "npsp-037",
+      "area": "Release Notes",
+      "title": "NPSP Managed Package Release Notes",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npsp_mp_release_notes.htm&release=264.0.0&type=5",
+      "summary": "Current release notes for the managed package.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-038",
+      "area": "Release Notes",
+      "title": "NPSP Winter '23 Release Notes (3.223)",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.nonprofit_success_pack_release_notes_240.htm&release=264.0.0&type=5",
+      "summary": "Winter '23 changes, including restricted access to NPSP Settings.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-039",
+      "area": "Release Notes",
+      "title": "NPSP Summer '22 Release Notes (3.220)",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.rn_npsp_nonprofit_success_pack_release_notes_238.htm&release=264.0.0&type=5",
+      "summary": "Summer '22 changes, issues closed, and new metadata.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-040",
+      "area": "Legacy",
+      "title": "Nonprofit Starter Pack (NPSP) Legacy Documentation",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.np_starter_pack_legacy_docs.htm&release=264.0.0&type=5",
+      "summary": "NPSP 2.0 documentation. Unsupported by Salesforce.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-041",
+      "area": "Legacy",
+      "title": "NPSP Documentation: Salesforce Classic Archive",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.np_starter_pack_docs_salesforce_classic.htm&release=264.0.0&type=5",
+      "summary": "NPSP 3.0 to 3.83 docs for Classic. Not maintained.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-042",
+      "area": "Migration",
+      "title": "Nonprofit Cloud Migration and Implementation Guides",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.npc_implementation_migration_guides.htm&release=264.0.0&type=5",
+      "summary": "Planning a move from NPSP to Nonprofit Cloud, Fundraising, and Program Management.",
+      "source": "Salesforce Help (admin/sfdo)"
+    },
+    {
+      "id": "npsp-043",
+      "area": "Adjacent",
+      "title": "Volunteers for Salesforce: Get Started",
+      "release": "264.0.0",
+      "url": "https://help.salesforce.com/s/articleView?id=sfdo.v4s_setup_get.htm&release=264.0.0&type=5",
+      "summary": "Adding Volunteers for Salesforce to an NPSP trial org.",
+      "source": "Salesforce Help (admin/sfdo)"
+    }
+  ]
+}
